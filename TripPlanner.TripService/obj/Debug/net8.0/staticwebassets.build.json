@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8l4tmgdbK3E2Z9/2LkqK57P1dGWOtd4ZaAwJyxDBCkg=",
+  "Source": "TripPlanner.TripService",
+  "BasePath": "_content/TripPlanner.TripService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
